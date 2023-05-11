@@ -13,6 +13,9 @@ In this GitHub repository, you will find all the code, resources, and documentat
 
 This project is an excellent example of what can be achieved with the power of embedded systems, the creativity of design, and the significance of air quality. We hope it inspires others to use technology for promoting environmental health and awareness.
 
+## System Overview
+![342382310_1624910484652155_7208045074813603858_n](https://github.com/lcomino64/4011-mech-flower/assets/69455774/017252a9-a658-44aa-9d4b-b87f573df80f)
+
 ## Communication Protocol
 ![Communication](https://github.com/lcomino64/4011-mech-flower/assets/69455774/9ad1305e-7dcd-457d-a201-2f24a91547fb)
 
