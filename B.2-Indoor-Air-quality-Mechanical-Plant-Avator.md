@@ -1,6 +1,8 @@
 Welcome to the 4011-mech-flower wiki!
 
 # Introduction
+
+## Communication Protocol
 ![Communication](https://github.com/lcomino64/4011-mech-flower/assets/69455774/9ad1305e-7dcd-457d-a201-2f24a91547fb)
 
 ## KPIs
