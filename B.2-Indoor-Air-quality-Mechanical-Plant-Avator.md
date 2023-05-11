@@ -18,7 +18,7 @@ This project is an excellent example of what can be achieved with the power of e
 
 ## Sensor Overview
 ### CCS811
-The CCS811 is a low-power digital gas sensor solution, which integrates a metal oxide (MOX) gas sensor to detect a wide range of Volatile Organic Compounds (VOCs) for indoor air quality monitoring, with a microcontroller unit (MCU) producing an equivalent CO2 (eCO2) reading.
+The CCS811 is a low-power digital gas sensor solution, which integrates a metal oxide (MOX) gas sensor to detect a wide range of Volatile Organic Compounds (VOCs) for indoor air quality monitoring, with a microcontroller unit (MCU) producing an equivalent CO2 (eCO2) reading.  The equivalent CO2 (eCO2) output range for CCS811 is from 400ppm to 8192ppm.
 
 The CCS811 supports multiple measurement modes that have been optimized for low-power consumption during an active sensor measurement and idle mode extending battery life in portable applications.
 
