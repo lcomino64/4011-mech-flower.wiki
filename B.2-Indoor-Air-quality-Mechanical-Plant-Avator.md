@@ -16,6 +16,12 @@ This project is an excellent example of what can be achieved with the power of e
 ## System Overview
 ![342382310_1624910484652155_7208045074813603858_n](https://github.com/lcomino64/4011-mech-flower/assets/69455774/017252a9-a658-44aa-9d4b-b87f573df80f)
 
+## Sensor Overview
+### CCS811
+The CCS811 is a low-power digital gas sensor solution, which integrates a metal oxide (MOX) gas sensor to detect a wide range of Volatile Organic Compounds (VOCs) for indoor air quality monitoring, with a microcontroller unit (MCU) producing an equivalent CO2 (eCO2) reading.
+
+The CCS811 supports multiple measurement modes that have been optimized for low-power consumption during an active sensor measurement and idle mode extending battery life in portable applications.
+
 ## Communication Protocol
 ![Communication](https://github.com/lcomino64/4011-mech-flower/assets/69455774/9ad1305e-7dcd-457d-a201-2f24a91547fb)
 
