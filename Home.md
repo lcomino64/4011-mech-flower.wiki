@@ -17,7 +17,7 @@ Manu is responsible for utilizing the Nordic Thingy:52 development kit to retrie
 ## Lachlan Comino
 <img width="261" alt="image" src="https://github.com/lcomino64/4011-mech-flower/assets/110876587/99034dc8-87b1-41d8-acca-83756a2bb11c">
 
-Lachlan Comino is responsible for
+Lachlan Comino is responsible for the BLE communications as well as the mechanical flower assembly and inner-electronics. 
 
 ## Christian De La Flor
 <img width="261" alt="image" src="https://github.com/lcomino64/4011-mech-flower/assets/110876587/639e5d7e-ad17-418a-a9f9-1b4bdb6463b5">
