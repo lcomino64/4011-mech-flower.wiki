@@ -9,7 +9,7 @@ The Thingy:52 communicates via Bluetooth to an Argon, a Wi-Fi enabled developmen
 
 Our goal with this project is to raise awareness about the importance of indoor air quality while also demonstrating the possibilities of using embedded systems to create interactive, effective, and aesthetically pleasing device.
 
-In this GitHub repository, you will find all the code, resources, and documentation utilised and produced within our project. Overall, it was a pleasure working on this project and it provided us an excellent example of what can be achieved through embedded systems and it's ability to solve various real world problems. 
+In this GitHub repository, you will find all the code, resources, and documentation utilised and produced within our project. Overall, it was a pleasure working on this project and it provided us an excellent example of what can be achieved through embedded systems and it's ability to produce interactive integrated systems to solve real world problems. 
 
 
 ## System Overview
