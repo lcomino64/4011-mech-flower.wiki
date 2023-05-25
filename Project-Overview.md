@@ -16,3 +16,9 @@ In this GitHub repository, you will find all the code, resources, and documentat
 
 # Key Performance Indicators
 
+# Sensor Overview
+## CCS811
+The HTS221 is a compact and efficient humidity and temperature sensor. It integrates a capacitive sensing element for humidity measurement and a band-gap temperature sensor. With a digital interface, it provides accurate humidity readings from 0% to 100% RH and temperature measurements from -40°C to +120°C. The HTS221 operates with low power consumption, making it suitable for various applications requiring reliable environmental monitoring.
+## HTS221
+The HTS221 is a compact and efficient humidity and temperature sensor. It integrates a capacitive sensing element for humidity measurement and a band-gap temperature sensor. With a digital interface, it provides accurate humidity readings from 0% to 100% RH and temperature measurements from -40°C to +120°C. The HTS221 operates with low power consumption, making it suitable for various applications requiring reliable environmental monitoring.
+
