@@ -13,7 +13,7 @@ In this GitHub repository, you will find all the code, resources, and documentat
 
 
 ## System Overview
-![342382310_1624910484652155_7208045074813603858_n](https://github.com/lcomino64/4011-mech-flower/assets/69455774/017252a9-a658-44aa-9d4b-b87f573df80f)
+<img width="458" alt="image" src="https://github.com/lcomino64/4011-mech-flower/assets/110876587/5c18617a-8b91-4fb0-a14e-f1e0010bb8a5">
 
 ## Sensor Overview
 ### CCS811
