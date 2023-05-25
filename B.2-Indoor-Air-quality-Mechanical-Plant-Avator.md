@@ -22,7 +22,7 @@ The CCS811 is a low-power digital gas sensor solution, which integrates a metal 
 The CCS811 supports multiple measurement modes that have been optimized for low-power consumption during an active sensor measurement and idle mode extending battery life in portable applications.
 
 ## Communication Protocol
-![Communication](https://github.com/lcomino64/4011-mech-flower/assets/69455774/9ad1305e-7dcd-457d-a201-2f24a91547fb)
+<img width="980" alt="image" src="https://github.com/lcomino64/4011-mech-flower/assets/110876587/77e9c711-9753-45a5-97d5-f21f5f847c14">
 
 ## KPIs
 ### Air Quality Measurement Accuracy
