@@ -17,9 +17,7 @@ In this GitHub repository, you will find all the code, resources, and documentat
 
 ## Sensor Overview
 ### CCS811
-The CCS811 is a low-power digital gas sensor solution, which integrates a metal oxide (MOX) gas sensor to detect a wide range of Volatile Organic Compounds (VOCs) for indoor air quality monitoring, with a microcontroller unit (MCU) producing an equivalent CO2 (eCO2) reading.  The equivalent CO2 (eCO2) output range for CCS811 is from 400ppm to 8192ppm.
-
-The CCS811 supports multiple measurement modes that have been optimized for low-power consumption during an active sensor measurement and idle mode extending battery life in portable applications.
+The CCS811 is a low-power digital gas sensor solution, which integrates a metal oxide (MOX) gas sensor to detect a wide range of Volatile Organic Compounds (VOCs) for indoor air quality monitoring, with a microcontroller unit (MCU) producing an equivalent CO2 (eCO2) reading.  The equivalent CO2 (eCO2) output range is from 400ppm to 8192ppm and eTVOC output range is from 0ppb to 1187ppb.
 
 ## Communication Protocol
 <img width="980" alt="image" src="https://github.com/lcomino64/4011-mech-flower/assets/110876587/77e9c711-9753-45a5-97d5-f21f5f847c14">
