@@ -10,14 +10,16 @@ Project Due Date: 26/05/23
 # Team Members:
 
 ## Manu Naganna
-![image](https://github.com/lcomino64/4011-mech-flower/assets/110876587/7e2dbfea-7e31-4bdf-852e-15dd56e47185)
+![image](https://github.com/lcomino64/4011-mech-flower/assets/110876587/e38a1149-6597-427e-a1f7-6215c1f4a57f)
+
 Manu is responsible for utilizing the Nordic Thingy:52 development kit to retrieve real-time sensor data from the CCS811 (TVOC & CO2 readings) and HTS221 (temperature & humidity readings).
 
 ## Lachlan Comino
-![image](https://github.com/lcomino64/4011-mech-flower/assets/110876587/4700e6f3-e7ba-418e-8922-558fff4a4653)
+<img width="261" alt="image" src="https://github.com/lcomino64/4011-mech-flower/assets/110876587/99034dc8-87b1-41d8-acca-83756a2bb11c">
 
 Lachlan Comino is responsible for
 
 ## Christian De La Flor
-![image](https://github.com/lcomino64/4011-mech-flower/assets/110876587/343b5396-3ce4-43ab-b501-939d266099a4)
+<img width="261" alt="image" src="https://github.com/lcomino64/4011-mech-flower/assets/110876587/639e5d7e-ad17-418a-a9f9-1b4bdb6463b5">
+
 Christian is responsible for incorporating data fusion with retrieved real-time sensor readings to produce a coherent "Air Quality" score. Further, he produced a real-time web dashboard to interact and display with the overall system status.
