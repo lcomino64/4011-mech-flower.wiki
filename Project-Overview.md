@@ -5,3 +5,5 @@ The purpose of this project was to produce a functional indoor air quality mecha
 # Equipment
 1x Nordic Semiconductor NRF52840 USB dongle
 1x Nordic Thingy:52 Prototyping Platform
+
+# Key Performance Indicators
