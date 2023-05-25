@@ -1,8 +1,11 @@
 # Project Details:
 Team: Ragnarok Blue
+
 Project: B.2 Indoor Air quality Mechanical Plant Avator
+
 Team Members: Manu Naganna, Lachlan Comino & Christian Delaflor
 
+Project Due Date: 26/05/23
 
 # Team Members:
 
