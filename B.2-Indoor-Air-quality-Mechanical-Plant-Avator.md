@@ -1,17 +1,16 @@
-Welcome to the 4011-mech-flower wiki!
+Welcome to the Team Ragnarok Blue wiki-page!
 
 # Introduction
-Welcome to our project repository for the Indoor Air Quality Mechanical Plant Avatar. This innovative project seamlessly blends environmental science, technology, and art to create a responsive physical model that depicts air quality in real time.
+Welcome to our project repository for the Indoor Air Quality Mechanical Plant Avatar project where the aim is to create a responsive physical model that depicts air quality in real time.
 
-The project utilizes the Thingy:52, an easy-to-use sensor development kit from Nordic Semiconductor, to measure indoor air quality. The sensor's readings are then used to control a mechanical flower inspired by [Blooming Marvelous Flower Lamp](https://www.instructables.com/Blooming-Marvelous-Flower-Lamp/). The behavior of the flower mimics that of a real plant, reacting to the air quality in its environment; the petals of the flower will open when the air quality is good and close when it is poor.
+The project utilizes the Thingy:52 sensor development kit from Nordic Semiconductor, to measure indoor air quality. The sensor's readings are then used to control a mechanical flower inspired by [Blooming Marvelous Flower Lamp](https://www.instructables.com/Blooming-Marvelous-Flower-Lamp/). The behaviour of the flower mimics that of a real plant, reacting to the air quality in its environment; the petals of the flower will open when the air quality is good and consequently close when it is poor.
 
-The Thingy:52 communicates via Bluetooth to an Argon, a powerful Wi-Fi enabled development kit ideal for connecting things to the cloud. The Argon then relays the data to a PC, where a user-friendly dashboard (or a mobile app) provides a visual representation of the air quality and the status of the mechanical flower.
+The Thingy:52 communicates via Bluetooth to an Argon, a Wi-Fi enabled development kit, which then relays the data to a PC. Here, a user-friendly dashboard (or a mobile app) provides a visual representation of the air quality and the status of the mechanical flower.
 
-Our goal with this project is to raise awareness about the importance of indoor air quality while also demonstrating the possibilities of using embedded systems to create interactive, educational, and aesthetically pleasing devices. We believe that technology can play a crucial role in helping us understand and navigate our relationship with the environment.
+Our goal with this project is to raise awareness about the importance of indoor air quality while also demonstrating the possibilities of using embedded systems to create interactive, effective, and aesthetically pleasing device.
 
-In this GitHub repository, you will find all the code, resources, and documentation needed to understand our project and potentially create your own version. We encourage you to explore, provide feedback, and contribute to our ongoing efforts to merge technology with environmental consciousness.
+In this GitHub repository, you will find all the code, resources, and documentation utilised and produced within our project. Overall, it was a pleasure working on this project and it provided us an excellent example of what can be achieved through embedded systems and it's ability to solve various real world problems. 
 
-This project is an excellent example of what can be achieved with the power of embedded systems, the creativity of design, and the significance of air quality. We hope it inspires others to use technology for promoting environmental health and awareness.
 
 ## System Overview
 ![342382310_1624910484652155_7208045074813603858_n](https://github.com/lcomino64/4011-mech-flower/assets/69455774/017252a9-a658-44aa-9d4b-b87f573df80f)
