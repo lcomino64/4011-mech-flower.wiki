@@ -10,7 +10,7 @@ Project Due Date: 26/05/23
 # Team Members:
 
 ## Manu Naganna
-![image](https://github.com/lcomino64/4011-mech-flower/assets/110876587/e38a1149-6597-427e-a1f7-6215c1f4a57f)
+![image](https://github.com/lcomino64/4011-mech-flower/assets/110876587/df45f09d-603c-4521-a421-0cb14dace776)
 
 Manu is responsible for utilizing the Nordic Thingy:52 development kit to retrieve real-time sensor data from the CCS811 (TVOC & CO2 readings) and HTS221 (temperature & humidity readings).
 
