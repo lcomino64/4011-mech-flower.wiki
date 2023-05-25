@@ -15,5 +15,5 @@ Manu is responsible for utilizing the Nordic Thingy:52 development kit to retrie
 ## Lachlan Comino
 Lachlan Comino is responsible for
 
-## Christian Delaflor
+## Christian De La Flor
 Christian is responsible for incorporating data fusion with retrieved real-time sensor readings to produce a coherent "Air Quality" score. Further, he produced a real-time web dashboard to interact and display with the overall system status.
