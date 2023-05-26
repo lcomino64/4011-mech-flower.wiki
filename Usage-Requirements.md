@@ -44,4 +44,4 @@ particle flash --usb argon_firmware.bin
 
 For simplicity, open this project in the Arduino IDE, and follow the errors from missing dependencies. They should be Adafruit's circuit playground library as well as IDE support for the board itself.
 
-Verify then flash the board.
+Verify the code then upload to the board via the IDE.
