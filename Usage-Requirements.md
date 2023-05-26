@@ -13,7 +13,9 @@ In tools there's a script that achieves this using west.
 
 ## nRF Dongle
 
-Download nrfutil and install. Make sure the nrfutil command is now available in your terminal. Doing this should then make the tools/flash_nrf.sh script automatically build and flash the code.
+Download nrfutil and install from https://www.nordicsemi.com/Products/Development-tools/nrf-util. 
+
+Make sure the nrfutil command is now available in your terminal and that all the packages in the package list are installed. Doing this should then make the tools/flash_nrf.sh script automatically build and flash the code.
 
 ## Particle Argon & Crickit Shield
 
