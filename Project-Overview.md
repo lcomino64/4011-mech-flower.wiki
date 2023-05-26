@@ -22,7 +22,7 @@ In this GitHub repository, you will find all the code, resources, and documentat
 
 
 # System Overview
-<img width="458" alt="image" src="https://github.com/lcomino64/4011-mech-flower/assets/110876587/5c18617a-8b91-4fb0-a14e-f1e0010bb8a5">
+<img width="471" alt="image" src="https://github.com/lcomino64/4011-mech-flower/assets/110876587/169e3095-ba40-4d17-b721-592139012c46">
 
 # Communication Protocol
 <img width="980" alt="image" src="https://github.com/lcomino64/4011-mech-flower/assets/110876587/77e9c711-9753-45a5-97d5-f21f5f847c14">
