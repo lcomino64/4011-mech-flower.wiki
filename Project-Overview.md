@@ -15,6 +15,10 @@ In this GitHub repository, you will find all the code, resources, and documentat
 
 1x Particle Argon Wi-Fi development kit
 
+1x Adafruit Circuit Playground
+
+1x Adafruit Crickit Shield for the Particle Argon
+
 1x Blooming Marvellous Flower Lamp
 
 
