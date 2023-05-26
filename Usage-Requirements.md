@@ -27,7 +27,18 @@ particle library add ArduinoJson
 particle library add HttpClient
 ```
 
-The code in "pf/flower_base" should then be able to be flashed like a typical project.
+The code in "pf/flower_base" should then be able to be flashed like a typical project, i.e.:
+
+Compile the binaries for an Argon board via:
+```
+particle compile argon <flower base directory>
+```
+
+Flash the board, make sure the board is in DFU mode (yellow):
+
+```
+particle flash --usb argon_firmware.bin
+```
 
 ## Circuit Playground
 
